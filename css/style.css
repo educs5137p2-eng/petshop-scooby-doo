@@ -1,0 +1,13 @@
+body { background-color: #eaf8fb; }
+.banner-topo { background-color: #5bbed5; text-align: center; padding-bottom: 10px; }
+.img-banner { width: 100%; height: auto; display: block; }
+.menu-banner { background-color: #5bbed5; padding: 10px; }
+.menu-banner a { text-decoration: none; }
+.menu-banner a:hover { text-decoration: underline; }
+.btn-azul { background-color: #5bbed5; border-color: #5bbed5; color: white; font-weight: bold; }
+.btn-azul:hover { background-color: #45a8bf; border-color: #45a8bf; color: white; }
+header a { text-decoration: none; }
+header a:hover { text-decoration: underline; }
+.card-img-top { height: 220px; object-fit: cover; }
+legend { color: #5bbed5; font-weight: bold; }
+h2, h3 { color: #45a8bf; }
