@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro e Agendamento - Petshop Scooby-Doo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="banner-topo">
+    <img src="banner.jpg" alt="Banner do Pet Shop Scooby-Doo com a Máquina de Mistério e o Scooby-Doo" class="img-banner">
+    <nav class="menu-banner">
+        <a href="index.html" class="text-white mx-2">Início</a>
+        <a href="cadastro.html" class="text-white fw-bold mx-2">Cadastro e Agendamento</a>
+    </nav>
+</header>
+
+<main class="container my-4">
+    <div class="text-center">
+        <img src="https://i.pinimg.com/736x/54/bc/5e/54bc5e08bdb0c70e0ae1c64390fbfb34.jpg" height="250" alt="Desenho do Scooby-Doo tomando banho" class="rounded">
+    </div>
+
+    <form id="formCadastro" action="#" method="POST" class="mt-4">
+
+        <fieldset class="border p-3 mb-3 rounded">
+            <legend class="float-none w-auto px-2">Informações Pessoais</legend>
+            <label for="nome" class="form-label">Nome completo:</label>
+            <input type="text" id="nome" name="nome" class="form-control" placeholder="Fulano de Tal" required>
+            <label for="cpf" class="form-label mt-2">CPF:</label>
+            <input type="text" id="cpf" name="cpf" class="form-control" placeholder="000.000.000-00" pattern="\d{3}\.\d{3}\.\d{3}-\d{2}" required>
+            <div class="mt-2">
+                <span>Sexo:</span>
+                <input type="radio" id="sexoM" name="sexo" value="Masculino" required> <label for="sexoM">Masculino</label>
+                <input type="radio" id="sexoF" name="sexo" value="Feminino"> <label for="sexoF">Feminino</label>
+                <input type="radio" id="sexoOutro" name="sexo" value="Outro"> <label for="sexoOutro">Outro</label>
+            </div>
+            <label for="endereco" class="form-label mt-2">Endereço:</label>
+            <input type="text" id="endereco" name="endereco" class="form-control" placeholder="Rua, número, bairro, cidade" required>
+        </fieldset>
+
+        <fieldset class="border p-3 mb-3 rounded">
+            <legend class="float-none w-auto px-2">Informações de Contato</legend>
+            <label for="telefone" class="form-label">Telefone / WhatsApp:</label>
+            <input type="tel" id="telefone" name="telefone" class="form-control" placeholder="(51) 98163-6520" pattern="\(\d{2}\) \d{5}-\d{4}" required>
+            <label for="email" class="form-label mt-2">E-mail:</label>
+            <input type="email" id="email" name="email" class="form-control" placeholder="exemplo@email.com" required>
+        </fieldset>
+
+        <fieldset class="border p-3 mb-3 rounded">
+            <legend class="float-none w-auto px-2">Informações do Pet</legend>
+            <span>Tipo do Pet:</span>
+            <input type="radio" id="cachorro" name="tipoPet" value="Cachorro" required> <label for="cachorro">Cachorro</label>
+            <input type="radio" id="gato" name="tipoPet" value="Gato"> <label for="gato">Gato</label>
+            <br>
+            <label for="nomePet" class="form-label mt-2">Nome do Pet:</label>
+            <input type="text" id="nomePet" name="nomePet" class="form-control" placeholder="Ex: Biluzinho, Mel" required>
+            <label for="raca" class="form-label mt-2">Raça:</label>
+            <input type="text" id="raca" name="raca" class="form-control" placeholder="Ex: Pitbull, Rottweiler" required>
+            <label for="idadePet" class="form-label mt-2">Idade (anos):</label>
+            <input type="number" id="idadePet" name="idadePet" class="form-control" min="0" max="30" placeholder="Ex: 3" required>
+        </fieldset>
+
+        <h3>Serviços</h3>
+        <img src="https://itpetblog.com.br/wp-content/uploads/2023/06/banho_no_inverno.jpg" height="200" alt="Cachorro tomando banho no pet shop" class="rounded mb-3">
+
+        <fieldset class="border p-3 mb-3 rounded">
+            <legend class="float-none w-auto px-2">Escolha o Serviço</legend>
+            <div class="form-check">
+                <input type="checkbox" id="banho" name="servico" value="Banho" class="form-check-input">
+                <label for="banho" class="form-check-label">Banho - R$ 50,00</label>
+            </div>
+            <div class="form-check">
+                <input type="checkbox" id="tosa" name="servico" value="Tosa" class="form-check-input">
+                <label for="tosa" class="form-check-label">Tosa - R$ 50,00</label>
+            </div>
+        </fieldset>
+
+        <fieldset class="border p-3 mb-3 rounded">
+            <legend class="float-none w-auto px-2">Agendamento - Tele-busca ou Entrega no Local</legend>
+            <div class="form-check">
+                <input type="radio" id="telebusca" name="entrega" value="Tele-busca (+ R$ 30,00)" class="form-check-input" required>
+                <label for="telebusca" class="form-check-label">Tele-busca - buscamos e entregamos (+ R$ 30,00)</label>
+            </div>
+            <div class="form-check">
+                <input type="radio" id="entregaLocal" name="entrega" value="Entrega no Local (sem custo)" class="form-check-input">
+                <label for="entregaLocal" class="form-check-label">Entrega no Local - você leva e busca (sem custo)</label>
+            </div>
+            <label for="dataHora" class="form-label mt-3">Escolha o dia e horário:</label>
+            <input type="datetime-local" id="dataHora" name="dataHora" class="form-control" required>
+            <small>Atendimento: Segunda a Sábado, das 8h às 18h.</small>
+        </fieldset>
+
+        <div id="resumo" class="alert alert-info" style="display:none;"></div>
+
+        <button type="submit" class="btn btn-azul">Enviar Cadastro e Agendar</button>
+        <button type="reset" class="btn btn-secondary">Limpar</button>
+    </form>
+</main>
+
+<footer class="text-center p-4 bg-light">
+    <p><strong>Petshop Scooby-Doo</strong> - Av Assis Brasil, 2816 - Porto Alegre, RS</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
